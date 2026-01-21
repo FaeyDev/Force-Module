@@ -1,0 +1,7 @@
+// 修改zipUrl里面的ads"数字"，可以下载过往版本。
+{
+	"version": "橴炫v101",
+	"versionCode": 102,
+	"zipUrl": "https://gitee.com/keytoolazy/mapdepot/raw/master/%E6%A8%A1%E5%9D%97/%E5%8E%BB%E5%B9%BF%E5%91%8A/ads101.zip",
+	"changelog": "https://gitee.com/keytoolazy/mapdepot/raw/master/%E6%A8%A1%E5%9D%97/%E5%8E%BB%E5%B9%BF%E5%91%8A/19.md"
+}

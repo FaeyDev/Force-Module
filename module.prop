@@ -1,0 +1,9 @@
+id=GGAT_10007
+name=去广告
+version=橴炫v114
+versionCode=115
+author=@coolapk 10007
+description=host+chattr+pm+iptables去广告，host规则来自网络+本人手动抓取。当前已经累积 [ 23980 ] 条host规则，当前状态[ 网络基本无影响 ](超过5万条会轻微影响网络，超过50万条网速则会有一定延迟。)
+updateJson=https://gitee.com/keytoolazy/mapdepot/raw/master/%E6%A8%A1%E5%9D%97/update/GGAT_10007.json
+#updateJson=https://keytoolazy.coding.net/p/hms-core/d/HMS-CORE/git/raw/master/ads/update.json
+

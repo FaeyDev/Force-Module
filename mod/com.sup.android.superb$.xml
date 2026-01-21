@@ -1,0 +1,47 @@
+<rules>
+  <service block="true" log="false">
+    <component-filter name="com.sup.android.superb/com.bytedance.push.appstatus.AppStatusServiceForPushProcess" />
+    <component-filter name="com.sup.android.superb/com.ss.android.message.log.LogService" />
+    <component-filter name="com.sup.android.superb/com.ss.android.message.NotifyService" />
+    <component-filter name="com.sup.android.superb/com.ss.android.socialbase.downloader.notification.DownloadNotificationService" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService6" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService7" />
+    <component-filter name="com.sup.android.superb/com.bytedance.common.wschannel.client.WsClientService" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService4" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService5" />
+    <component-filter name="com.sup.android.superb/com.alibaba.sdk.android.push.PushIntentService" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService8" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService9" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService2" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService3" />
+    <component-filter name="com.sup.android.superb/com.amap.api.location.APSService" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService0" />
+    <component-filter name="com.sup.android.superb/com.bytedance.org.chromium.content.app.SandboxedProcessService1" />
+    <component-filter name="com.sup.android.superb/com.umeng.message.UmengIntentService" />
+    <component-filter name="com.sup.android.superb/com.taobao.accs.ChannelService$KernelService" />
+    <component-filter name="com.sup.android.superb/com.tt.miniapphost.placeholder.MiniappService3" />
+    <component-filter name="com.sup.android.superb/com.tt.miniapphost.placeholder.MiniappService4" />
+    <component-filter name="com.sup.android.superb/com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService" />
+    <component-filter name="com.sup.android.superb/com.ss.android.push.DefaultService" />
+    <component-filter name="com.sup.android.superb/com.bytedance.common.wschannel.server.WsChannelService" />
+    <component-filter name="com.sup.android.superb/com.taobao.accs.data.MsgDistributeService" />
+    <component-filter name="com.sup.android.superb/com.umeng.UmengMessageHandler" />
+    <component-filter name="com.sup.android.superb/com.taobao.accs.ChannelService" />
+    <component-filter name="com.sup.android.superb/com.tt.miniapphost.placeholder.MiniappService1" />
+    <component-filter name="com.sup.android.superb/com.tt.miniapphost.placeholder.MiniappService2" />
+    <component-filter name="com.sup.android.superb/com.ss.android.newmedia.redbadge.RedBadgePushProcessService" />
+  </service>
+  <broadcast block="true" log="false">
+    <component-filter name="com.sup.android.superb/com.bytedance.frameworks.plugin.stub.p1.StubReceiver" />
+    <component-filter name="com.sup.android.superb/com.ss.android.push.window.oppo.ScreenReceiver" />
+    <component-filter name="com.sup.android.superb/com.taobao.accs.EventReceiver" />
+    <component-filter name="com.sup.android.superb/com.ss.android.article.base.feature.plugin.PluginReportReceiver" />
+    <component-filter name="com.sup.android.superb/com.umeng.message.NotificationProxyBroadcastReceiver" />
+    <component-filter name="com.sup.android.superb/com.alibaba.sdk.android.push.SystemEventReceiver" />
+    <component-filter name="com.sup.android.superb/com.taobao.agoo.AgooCommondReceiver" />
+    <component-filter name="com.sup.android.superb/com.bytedance.frameworks.plugin.receiver.MiraErrorLogReceiver" />
+    <component-filter name="com.sup.android.superb/com.bytedance.embedapplog.collector.Collector" />
+    <component-filter name="com.sup.android.superb/com.taobao.accs.ServiceReceiver" />
+    <component-filter name="com.sup.android.superb/com.bytedance.frameworks.plugin.stub.p0.StubReceiver" />
+  </broadcast>
+</rules>
